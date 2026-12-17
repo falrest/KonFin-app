@@ -17,7 +17,7 @@ Double-click `setup.bat`
 atau di PowerShell:
 
 ```powershell
-cd example-app
+cd KonFin-app
 composer install
 php artisan key:generate
 if (!(Test-Path database\database.sqlite)) { New-Item database\database.sqlite -ItemType File }
@@ -27,7 +27,7 @@ php artisan db:seed --force
 
 ### Mac/Linux
 ```bash
-cd example-app
+cd KonFin-app
 composer install
 php artisan key:generate
 touch database/database.sqlite
