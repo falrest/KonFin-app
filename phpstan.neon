@@ -1,0 +1,13 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app/
+    level: 5
+    treatPhpDocTypesAsCertain: false
+    ignoreErrors:
+        # Eloquent relation / Collection template noise (not logic bugs)
+        - '#should return Illuminate\\Support\\Collection#'
+        - '#Access to an undefined property Illuminate\\Database\\Eloquent\\Model::#'
+        - '#Parameter \#1 \$transactions of method#'

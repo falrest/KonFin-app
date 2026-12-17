@@ -1,0 +1,22 @@
+========================================
+  KonveksiFin - Panduan Menjalankan
+========================================
+
+1. Install Composer (jika belum):
+   https://getcomposer.org/download/
+
+2. Di folder example-app, jalankan:
+
+   composer install
+   php artisan key:generate
+   php artisan migrate --force
+   php artisan db:seed --force
+   php artisan serve
+
+3. Buka browser:
+   http://127.0.0.1:8000/
+   atau http://127.0.0.1:8000/login
+
+4. Akun demo:
+   Admin    : admin / admin123
+   Karyawan : karyawan / user123
