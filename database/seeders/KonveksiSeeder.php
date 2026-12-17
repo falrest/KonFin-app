@@ -36,7 +36,7 @@ class KonveksiSeeder extends Seeder
         Setting::setValue('businessName', 'KonveksiFin');
         Setting::setValue('rates', ['Topi' => 2500, 'Dasi' => 1800]);
 
-        User::create(['name' => 'Admin', 'email' => 'admin@konveksifin.local', 'username' => 'admin', 'password' => Hash::make('admin123'), 'role' => 'admin']);
+        User::create(['name' => 'Admin', 'email' => 'admin@konveksifin.local', 'username' => 'admin', 'password' => Hash::make(config('demo.admin_password')), 'role' => 'admin']);
         $empsData = [
             ['karyawan', 'Budi Santoso', 'Topi'],
             ['siti', 'Siti Aminah', 'Dasi'],
@@ -45,7 +45,7 @@ class KonveksiSeeder extends Seeder
         ];
         $emps = [];
         foreach ($empsData as [$u,$n,$p]) {
-            $emps[] = User::create(['name' => $n, 'email' => $u.'@konveksifin.local', 'username' => $u, 'password' => Hash::make('user123'), 'role' => 'user', 'produk' => $p]);
+            $emps[] = User::create(['name' => $n, 'email' => $u.'@konveksifin.local', 'username' => $u, 'password' => Hash::make(config('demo.user_password')), 'role' => 'user', 'produk' => $p]);
         }
         [$budi,$siti,$joko,$rina] = $emps;
 

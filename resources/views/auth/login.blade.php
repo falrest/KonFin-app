@@ -24,13 +24,5 @@
       @endif
       <button class="btn btn-primary btn-lg btn-block" type="submit">MASUK</button>
     </form>
-
-    <div class="demo">
-      <p class="demo-title">Akun demo (tekan untuk mengisi otomatis)</p>
-      <div class="demo-list">
-        <button type="button" class="demo-item" data-demo-user="admin" data-demo-pass="admin123"><strong>Admin</strong><span>admin / admin123</span></button>
-        <button type="button" class="demo-item" data-demo-user="karyawan" data-demo-pass="user123"><strong>Karyawan</strong><span>karyawan / user123</span></button>
-      </div>
-    </div>
   </main>
 @endsection

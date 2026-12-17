@@ -48,22 +48,6 @@
   });
 
   /* --------------------------------------------------------------------------
-   * Login: demo account autofill
-   * -------------------------------------------------------------------------- */
-  document.querySelectorAll('[data-demo-user]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const form = document.getElementById('loginForm');
-      if (!form) return;
-      const userInput = form.querySelector('input[name="username"]');
-      const passInput = form.querySelector('input[name="password"]');
-      if (userInput) userInput.value = btn.dataset.demoUser || '';
-      if (passInput) passInput.value = btn.dataset.demoPass || '';
-      const submitBtn = form.querySelector('button[type="submit"]');
-      if (submitBtn) submitBtn.focus();
-    });
-  });
-
-  /* --------------------------------------------------------------------------
    * Print trigger
    * -------------------------------------------------------------------------- */
   document.querySelectorAll('[data-print]').forEach((btn) => {

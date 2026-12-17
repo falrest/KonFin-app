@@ -55,7 +55,7 @@
       </label>
       <label class="field">
         <span class="field-label">Kata sandi awal</span>
-        <input name="password" type="text" autocomplete="off" value="{{ session('open_modal') === 'modal-add-employee' ? old('password', 'user123') : 'user123' }}">
+        <input name="password" type="password" autocomplete="new-password" required>
         <small>Minimal 6 karakter.</small>
       </label>
       <label class="field">
